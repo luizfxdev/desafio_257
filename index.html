@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heróis do JSON</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Heróis do JSON</h1>
+      <p class="subtitle">Transforme desafios em recompensas épicas!</p>
+
+      <div class="form-section">
+        <h2>Criar Missão</h2>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label for="mission-id">ID da Missão</label>
+            <input type="number" id="mission-id" placeholder="Ex: 1" />
+          </div>
+          <div class="input-group">
+            <label for="mission-name">Nome da Missão</label>
+            <input type="text" id="mission-name" placeholder="Ex: Resgate!" />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="mission-desc">Descrição da Missão</label>
+          <textarea id="mission-desc" placeholder="Ex: Salve o habitante da aldeia"></textarea>
+        </div>
+
+        <h3>Desafios</h3>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label for="risk-primary">Risco Primário</label>
+            <input type="number" id="risk-primary" placeholder="1-5" />
+          </div>
+          <div class="input-group">
+            <label for="reward-primary">Recompensa Primária</label>
+            <input type="number" id="reward-primary" placeholder="Ouro" />
+          </div>
+        </div>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label for="risk-secondary">Risco Secundário</label>
+            <input type="number" id="risk-secondary" placeholder="1-5" />
+          </div>
+          <div class="input-group">
+            <label for="reward-secondary">Recompensa Secundária</label>
+            <input type="number" id="reward-secondary" placeholder="Ouro" />
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button id="transform-btn" style="--clr: #00ff9d"><span>TRANSFORMAR</span><i></i></button>
+          <button id="return-btn" style="--clr: #00ff9d"><span>RECRIAR MISSÃO</span><i></i></button>
+        </div>
+      </div>
+
+      <div class="result-section">
+        <h2>Resultado</h2>
+        <div id="calculation-steps" class="calculation-steps"></div>
+        <pre id="result-output"></pre>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
